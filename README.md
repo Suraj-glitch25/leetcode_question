@@ -10,6 +10,6 @@ Automatically synced LeetCode problem-solving stats.
 |---|---:|---:|
 | Easy | 3 | 982 |
 | Medium | 3 | 2166 |
-| Hard | 0 | 1003 |
-| **All** | **6** | **4151** |
+| Hard | 0 | 1004 |
+| **All** | **6** | **4152** |
 <!-- LEETCODE-STATS:END -->
